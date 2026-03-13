@@ -1,0 +1,5 @@
+fastapi==0.111.1
+uvicorn[standard]==0.22.0
+SQLAlchemy==2.0.22
+pydantic==2.8.0
+vaderSentiment==3.3.2
